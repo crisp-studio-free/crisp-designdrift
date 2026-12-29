@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.crisp-studio-free/crisp-designdrift",
+  "title": "Crisp DesignDrift",
+  "description": "Local design drift scanner for AI-generated UI code: 5 core rules, score, DESIGN.md skeleton and a local MCP server.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/crisp-studio-free/crisp-designdrift",
+    "source": "github",
+    "id": "1516477090"
+  },
+  "websiteUrl": "https://crisp-studio-hub.pages.dev/crisp-designdrift/demo/"
+}

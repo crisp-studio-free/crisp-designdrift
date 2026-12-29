@@ -1,0 +1,36 @@
+Crisp DesignDrift — License
+Copyright (c) 2026 CS Crisp Studio. All rights reserved.
+
+The Free edition — the `free/` CLI and MCP server (5 core rules, top 10 findings,
+drift score, DESIGN.md skeleton) — may be used, modified and distributed for
+personal and commercial projects free of charge.
+
+The Pro edition — all 10 drift rules, unlimited findings, HTML / JSON / Markdown
+reports, the complete agent-ready DESIGN.md, the fix plan with Tailwind config
+patch suggestions, the --fail-on CI gate, baseline snapshots with an ignore list,
+and the MCP tools drift_diff, drift_generate_design_md and drift_fix_plan —
+requires a Pro license (one-time purchase, US$29):
+
+1. Grant. A Pro license grants you a non-exclusive, non-transferable, lifetime
+   license to use Crisp DesignDrift Pro in unlimited personal and commercial
+   projects, including client work. One license key covers up to five (5)
+   devices; activations can be released at any time in the Polar customer
+   portal or with the deactivate command.
+
+2. Restrictions. You may not sell, resell, sublicense, redistribute or publish
+   this package, the Pro CLI or MCP bundle, or its source code as a design
+   linter, starter kit, template or similar product, whether paid or free.
+   You may not share license keys.
+
+3. Ownership. CS Crisp Studio retains all copyright and intellectual property
+   rights in the software. No trademark rights are granted.
+
+4. Warranty. The software is provided "as is", without warranty of any kind,
+   express or implied, including but not limited to the warranties of
+   merchantability, fitness for a particular purpose and non-infringement.
+
+5. Refunds. Requests within 14 days of purchase are handled at the support
+   address below.
+
+Support: a27685608@gmail.com
+Store: https://crisp-studio-hub.pages.dev/

@@ -1,0 +1,14 @@
+{
+  "name": "crisp-designdrift-free",
+  "version": "1.0.0",
+  "description": "Crisp DesignDrift (Free) — design drift scanner CLI + MCP for AI-generated UI code. 5 core rules, top 10 findings, DESIGN.md skeleton.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "crisp-designdrift": "bin/crisp-designdrift.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
