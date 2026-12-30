@@ -1,14 +1,18 @@
 # Crisp DesignDrift — Free edition
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/crisp-studio-free/crisp-designdrift)
+
 ![Crisp DesignDrift — design drift scanner for AI-generated UI](assets/card.png)
 
 **Find design drift in AI-generated UI code before it ships.** A zero-dependency Node CLI + local MCP server that scans HTML, CSS, JSX/TSX, Vue, Svelte and Tailwind code and reports where the interface has drifted away from a coherent design system.
 
 This repository is the **Free edition** of Crisp DesignDrift v1.0.0: **5 core rules, the top 10 findings, a drift score (0–100) and a `DESIGN.md` skeleton**, with its own CLI (`bin/crisp-designdrift.mjs`) and a one-tool MCP server (`mcp/server.mjs`). No account, no network calls, no telemetry, no license check — and **no license code or Pro rules** in this repository.
 
-- **Live demo (offline, real scans):** https://crisp-studio-hub.pages.dev/crisp-designdrift/demo/ — 11/100 (F) with 172 findings before, 100/100 (A) with 0 after
-- **Product page:** https://crisp-studio-hub.pages.dev/p/crisp-designdrift/
-- **Pro — US$29 one-time, lifetime, 5 devices per key:** [buy on Polar](https://buy.polar.sh/polar_cl_3AvrXhLOMGEFKNOFVoFTMw9hX5Pyt85ScvXTQ4cudDv) or [buy on Gumroad](https://8563461999652.gumroad.com/l/crisp-designdrift)
+**Listed on [mcpservers.org](https://mcpservers.org/servers/crisp-studio-free/crisp-designdrift)**
+
+- **Live demo (offline, real scans):** [crisp-studio-hub.pages.dev/crisp-designdrift/demo/](https://crisp-studio-hub.pages.dev/crisp-designdrift/demo/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift) — 11/100 (F) with 172 findings before, 100/100 (A) with 0 after
+- **Product page:** [crisp-studio-hub.pages.dev/p/crisp-designdrift/](https://crisp-studio-hub.pages.dev/p/crisp-designdrift/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift)
+- **Pro — US$29 one-time, lifetime, 5 devices per key:** [buy on Polar](https://buy.polar.sh/polar_cl_3AvrXhLOMGEFKNOFVoFTMw9hX5Pyt85ScvXTQ4cudDv?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift) or [buy on Gumroad](https://8563461999652.gumroad.com/l/crisp-designdrift?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift)
 
 ![Crisp DesignDrift live demo](assets/demo-desktop.png)
 
@@ -93,7 +97,7 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | node mcp/server.mjs
 
 **What the Pro edition adds**
 
-US$29 one-time · lifetime · 5 devices per key — https://buy.polar.sh/polar_cl_3AvrXhLOMGEFKNOFVoFTMw9hX5Pyt85ScvXTQ4cudDv (also on Gumroad: https://8563461999652.gumroad.com/l/crisp-designdrift)
+US$29 one-time · lifetime · 5 devices per key — [buy on Polar](https://buy.polar.sh/polar_cl_3AvrXhLOMGEFKNOFVoFTMw9hX5Pyt85ScvXTQ4cudDv?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift) or [buy on Gumroad](https://8563461999652.gumroad.com/l/crisp-designdrift?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift)
 
 - **5 more rules** — low-contrast text pairs (WCAG AA), conflicting button styles, arbitrary Tailwind values like `p-[13px]`, typography sprawl, z-index escalation
 - **Unlimited findings** and full **HTML / JSON / Markdown reports**
@@ -111,9 +115,10 @@ The Free edition may be used, modified and distributed for personal and commerci
 
 ## Links
 
-- Live demo: https://crisp-studio-hub.pages.dev/crisp-designdrift/demo/
-- Product page: https://crisp-studio-hub.pages.dev/p/crisp-designdrift/
-- Store: https://crisp-studio-hub.pages.dev/
-- Pro checkout (US$29 one-time): https://buy.polar.sh/polar_cl_3AvrXhLOMGEFKNOFVoFTMw9hX5Pyt85ScvXTQ4cudDv
-- Gumroad ($29 unlocked Pro): https://8563461999652.gumroad.com/l/crisp-designdrift
+- Listed on mcpservers.org: https://mcpservers.org/servers/crisp-studio-free/crisp-designdrift
+- Live demo: https://crisp-studio-hub.pages.dev/crisp-designdrift/demo/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift
+- Product page: https://crisp-studio-hub.pages.dev/p/crisp-designdrift/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift
+- Store: https://crisp-studio-hub.pages.dev/?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift
+- Pro checkout (US$29 one-time): https://buy.polar.sh/polar_cl_3AvrXhLOMGEFKNOFVoFTMw9hX5Pyt85ScvXTQ4cudDv?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift
+- Gumroad ($29 unlocked Pro): https://8563461999652.gumroad.com/l/crisp-designdrift?utm_source=github&utm_medium=readme_mcp&utm_campaign=crisp-designdrift
 - Support: a27685608@gmail.com
